@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home"
+   >
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.HomeFragment"
+        android:label="@string/menu_reader"
+        tools:layout="@layout/fragment_home">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_pending"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.UnreadFragment"
+        android:label="@string/menu_pending"
+        tools:layout="@layout/fragment_pending" >
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_read"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.ReadFragment"
+        android:label="@string/menu_read"
+        tools:layout="@layout/fragment_route_read" >
+
+    </fragment>
+    <fragment
+        android:id="@+id/nav_printed"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.PrintedFragment"
+        android:label="@string/menu_printed"
+        tools:layout="@layout/printed_fragment"/>
+    <fragment
+        android:id="@+id/nav_uploaded"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.UploadedFragment"
+        android:label="@string/menu_uploaded"
+        tools:layout="@layout/uploaded_fragment"/>
+    <fragment
+        android:id="@+id/nav_notfound"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.NotFoundFragment"
+        android:label="@string/menu_notfound"
+        tools:layout="@layout/not_found_fragment"/>
+    <fragment
+        android:id="@+id/nav_found"
+        android:name="com.gte.meterreadingceneco.found_meters.presentation.FoundFragment"
+        android:label="@string/menu_found"
+        tools:layout="@layout/found_fragment"/>
+    <fragment
+        android:id="@+id/nav_upload"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.UploadFragment"
+        android:label="Upload"
+        tools:layout="@layout/upload_fragment"/>
+
+    <fragment
+        android:id="@+id/nav_error_upload"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.ErrorUploadFragment"
+        android:label="Error Upload"
+        tools:layout="@layout/fragment_error_upload"/>
+
+
+    <fragment
+        android:id="@+id/nav_download"
+        android:name="com.gte.meterreadingceneco.main_feature.presentation.view.fragments.DownloadFragment"
+        android:label="Download"
+        tools:layout="@layout/download_fragment"/>
+    <fragment
+        android:id="@+id/nav_analytics"
+        android:name="com.gte.meterreadingceneco.analytics.presentation.AnalyticsContainerFragment"
+        android:label="CENECO"
+        tools:layout="@layout/fragment_analytics_container"/>
+    <fragment
+        android:id="@+id/nav_update_password"
+        android:name="com.gte.meterreadingceneco.change_password.presentation.UpdatePasswordFragment"
+        android:label="Update Password"
+        tools:layout="@layout/fragment_update_password" />
+</navigation>

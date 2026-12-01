@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".view.fragments.dialogs.SelectPrinterFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <LinearLayout
+            android:id="@+id/lnr_close"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:background="@color/md_theme_light_primary"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select printer"
+            android:textAppearance="@style/TextAppearance.AppCompat.Headline"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginTop="15dp"
+            />
+
+        <RadioGroup
+            android:id="@+id/rd_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp">
+            <RadioButton
+                android:id="@+id/rb_datamax"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/printer_datamax"/>
+            <RadioButton
+                android:id="@+id/rb_wossim"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/printer_wossim"/>
+        </RadioGroup>
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/toggleButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:gravity="center"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/btn_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAllCaps="false"
+                android:text="@string/cancel"
+                android:layout_weight="1"
+                android:textSize="18sp"
+                style="@style/Button.Theme.M3.Segment"
+                android:textColor="@color/md_theme_light_onSurface"
+                />
+            <Button
+                android:id="@+id/btn_save"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAllCaps="false"
+                android:layout_weight="1"
+                android:textSize="18sp"
+                android:text="@string/save"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:backgroundTint="@color/md_theme_light_primary"
+                style="@style/Button.Theme.M3.Segment"
+                tools:ignore="UnusedAttribute" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+    </LinearLayout>
+</FrameLayout>

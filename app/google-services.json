@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "959243868039",
+    "project_id": "mrb-ceneco",
+    "storage_bucket": "mrb-ceneco.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959243868039:android:0dd0c587d843bd67482522",
+        "android_client_info": {
+          "package_name": "com.gte.meterreadingceneco"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "959243868039-31l91u9uo3pp0m927qjasdovg8vlqrsr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPC5BCGpOmNuUyPGBn1m8EqAi29N6-FEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "959243868039-31l91u9uo3pp0m927qjasdovg8vlqrsr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959243868039:android:a71f3fa5dbb05dc6482522",
+        "android_client_info": {
+          "package_name": "com.gte.meterreadingceneco.client"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "959243868039-31l91u9uo3pp0m927qjasdovg8vlqrsr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPC5BCGpOmNuUyPGBn1m8EqAi29N6-FEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "959243868039-31l91u9uo3pp0m927qjasdovg8vlqrsr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

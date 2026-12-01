@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/lnr_close"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:background="@color/md_theme_light_primary"
+            >
+            <ImageView
+                android:id="@+id/close_dialog"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_close"
+                android:layout_gravity="center_horizontal|end"
+                android:layout_marginEnd="20dp"
+                app:tint="@color/md_theme_light_onPrimary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lbl_averaging"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Allow averaging"
+            android:paddingTop="9dp"
+            android:layout_marginStart="20dp"
+            android:textSize="18sp"
+            android:layout_below="@+id/lnr_close"
+            android:textColor="@color/md_theme_light_shadow"
+            />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switch_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:trackTint="@drawable/switch_track_selector"
+            app:thumbTint="@drawable/switch_thumb"
+            android:switchMinWidth="60dp"
+            android:checked="false"
+            android:thumbTint="@color/green"
+            tools:ignore="UnusedAttribute,UseSwitchCompatOrMaterialXml"
+            tools:targetApi="lollipop"
+            android:layout_below="@+id/lnr_close"
+            android:layout_marginEnd="20dp"
+            android:layout_alignParentEnd="true"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/switch_button"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="50dp"
+            android:text="To Turning on allowing the application to generate bill using average consumption."
+            />
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

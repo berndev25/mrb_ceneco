@@ -1,0 +1,45 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".view.MainActivity">
+
+
+    <item
+        android:id="@+id/menu_scanner"
+        android:icon="@drawable/ic_scanner"
+        android:orderInCategory="200"
+        app:showAsAction="ifRoom"
+        android:title=""/>
+
+    <item
+        android:id="@+id/menu_auto_sync"
+        android:icon="@drawable/ic_sync"
+        android:orderInCategory="200"
+        app:showAsAction="ifRoom"
+        android:title=""/>
+<!--    <item-->
+<!--        android:id="@+id/filter_serial_number"-->
+<!--        android:title="@string/filter_by_serial_number"-->
+<!--        app:showAsAction="never" />-->
+
+
+<!--    <item-->
+<!--        android:id="@+id/filter_name"-->
+<!--        android:title="@string/filter_by_name"-->
+<!--        app:showAsAction="never" />-->
+<!--    <item-->
+<!--        android:id="@+id/filter_account_id"-->
+<!--        android:title="@string/filter_by_account_id"-->
+<!--        app:showAsAction="never" />-->
+
+<!--    <item-->
+<!--        android:id="@+id/filter_sequence_number"-->
+<!--        android:title="@string/filter_by_sequence_number"-->
+<!--        app:showAsAction="never" />-->
+
+<!--    <item-->
+<!--        android:id="@+id/turn_off_filter"-->
+<!--        android:title="@string/turn_off_filter"-->
+<!--        app:showAsAction="never" />-->
+
+</menu>

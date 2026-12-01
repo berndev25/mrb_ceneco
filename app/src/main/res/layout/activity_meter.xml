@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layoutDescription="@xml/activity_meter_scene"
+    tools:context=".view.accounts.MeterActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimaryDark"
+            android:theme="@style/ToolbarTheme"
+            app:layout_scrollFlags="scroll|enterAlways" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/materialCardView"
+        style="@style/MRB.CardView.Theme"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/appBarLayout">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="15dp">
+
+            <TextView
+                android:id="@+id/lbl_acc_id"
+                android:layout_width="130dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto_medium"
+                android:text="@string/account_id"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_acc_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@+id/lbl_acc_id"
+                android:layout_toRightOf="@+id/lbl_acc_id"
+                android:fontFamily="@font/roboto_medium"
+                android:gravity="right"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp"
+                tools:ignore="RtlHardcoded" />
+
+            <TextView
+                android:id="@+id/lbl_meter_serial"
+                android:layout_width="130dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_acc_id"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/roboto_medium"
+                android:text="@string/meter_serial_no"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_meter_serial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_acc_id"
+                android:layout_marginTop="10dp"
+                android:layout_toEndOf="@+id/lbl_meter_serial"
+                android:layout_toRightOf="@+id/lbl_meter_serial"
+                android:fontFamily="@font/roboto_medium"
+                android:gravity="right"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp"
+                tools:ignore="RtlHardcoded" />
+
+            <TextView
+                android:id="@+id/lbl_acc_name"
+                android:layout_width="130dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_meter_serial"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/roboto_medium"
+                android:text="@string/account_name"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_acc_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/lbl_meter_serial"
+                android:layout_marginTop="10dp"
+                android:layout_toEndOf="@+id/lbl_acc_name"
+                android:layout_toRightOf="@+id/lbl_acc_name"
+                android:fontFamily="@font/roboto_medium"
+                android:gravity="right"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp"
+                tools:ignore="RtlHardcoded" />
+
+            <TextView
+                android:id="@+id/lbl_address"
+                android:layout_width="130dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_acc_name"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/roboto_medium"
+                android:text="@string/address"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_acc_name"
+                android:layout_marginTop="10dp"
+                android:layout_toEndOf="@+id/lbl_address"
+                android:layout_toRightOf="@+id/lbl_address"
+                android:fontFamily="@font/roboto_medium"
+                android:gravity="right"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp"
+                tools:ignore="RtlHardcoded" />
+
+            <TextView
+                android:id="@+id/lbl_classification"
+                android:layout_width="130dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_address"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/roboto_medium"
+                android:text="@string/classification"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_classification"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_address"
+                android:layout_marginTop="10dp"
+                android:layout_toEndOf="@+id/lbl_classification"
+                android:layout_toRightOf="@+id/lbl_classification"
+                android:fontFamily="@font/roboto_medium"
+                android:gravity="right"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp"
+                tools:ignore="RtlHardcoded" />
+
+            <TextView
+                android:id="@+id/lbl_meter_brand"
+                android:layout_width="130dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_classification"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/roboto_medium"
+                android:text="@string/meter_brand"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_meter_brand"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_classification"
+                android:layout_marginTop="10dp"
+                android:layout_toEndOf="@+id/lbl_meter_brand"
+                android:fontFamily="@font/roboto_medium"
+                android:gravity="end"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:textSize="16sp" />
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_input_reading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/md_theme_light_primary"
+        android:background="@drawable/custom_border"
+        android:text="@string/input_reading"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/materialCardView" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_view_map"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/custom_border"
+        android:text="@string/view_map"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_input_reading" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_not_found"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/custom_border"
+        android:text="@string/not_found_meter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_view_map" />
+
+</androidx.constraintlayout.motion.widget.MotionLayout>

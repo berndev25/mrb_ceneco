@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/toggleButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:gravity="center"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/btn_view_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="View Map"
+            android:layout_weight="1"
+            android:textSize="18sp"
+            style="@style/Button.Theme.M3.Segment" />
+        <Button
+            android:id="@+id/btn_tag_not_found"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:layout_weight="1"
+            android:textSize="18sp"
+            android:text="Not Found"
+            style="@style/Button.Theme.M3.Segment"
+            />
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+</LinearLayout>

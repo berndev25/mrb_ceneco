@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_light_onPrimary"
+    >
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_marginTop="?android:actionBarSize"
+            >
+
+            <TextView
+                android:id="@+id/tv_close"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="X"
+                android:gravity="end|center_vertical"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:paddingEnd="10dp"
+                android:textSize="30sp"
+                android:textColor="@color/md_theme_light_onPrimary"
+                android:background="@color/md_theme_light_primary"
+                tools:ignore="RtlSymmetry" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                >
+
+                <AutoCompleteTextView
+                    android:id="@+id/tv_route_code_auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="40dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="40dp"
+                    android:hint="Select route"
+                    android:paddingStart="5dp"
+                    android:background="@drawable/drw_autocomplete"
+                    />
+
+                <ImageView
+                    android:id="@+id/iv_dropdown"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/ic_drop_down"
+                    android:layout_alignEnd="@+id/tv_route_code_auto"
+                    android:layout_alignTop="@+id/tv_route_code_auto"
+                    android:layout_alignBottom="@+id/tv_route_code_auto"
+                    />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/txt_meter_serial"
+                    style="@style/TextField.Theme"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="40dp"
+                    android:layout_marginEnd="40dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_centerVertical="true"
+                    android:layout_below="@+id/tv_route_code_auto"
+                    android:hint="@string/meter_serial_found">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:textColor="@color/md_theme_light_secondary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <ImageButton
+                    android:id="@+id/iv_scanner"
+                    android:layout_width="50dp"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="5dp"
+                    android:paddingBottom="5dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_scanner"
+                    android:contentDescription="@string/image_scanner"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignBottom="@+id/txt_meter_serial"
+                    android:layout_alignTop="@+id/txt_meter_serial"
+                    android:layout_marginEnd="39dp"
+                    android:layout_marginTop="4dp"
+                    app:tint="@color/md_theme_light_primary" />
+            </RelativeLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txt_meter_brand"
+                style="@style/TextField.Theme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="40dp"
+                android:hint="Meter Brand">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:textColor="@color/md_theme_light_secondary"
+                    android:textColorHint="#546E7A"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txt_reading"
+                style="@style/TextField.Theme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="40dp"
+                android:hint="@string/reading_found">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/md_theme_light_primary"
+                    android:textColorHint="#546E7A"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txt_remarks"
+                style="@style/TextField.Theme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="40dp"
+                android:hint="@string/remarks_found">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:textColor="@color/md_theme_light_secondary"
+                    android:textColorHint="#546E7A"
+                    tools:ignore="TextContrastCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/toggleButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="40dp"
+                android:layout_marginBottom="50dp"
+                android:weightSum="2">
+
+                <Button
+                    android:id="@+id/btn_cancel_reading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAllCaps="false"
+                    android:text="@string/cancel"
+                    android:layout_weight="1"
+                    android:textSize="18sp"
+                    style="@style/Button.Theme.M3.Segment" />
+                <Button
+                    android:id="@+id/btn_save_reading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAllCaps="false"
+                    android:layout_weight="1"
+                    android:textSize="18sp"
+                    android:text="@string/save"
+                    android:textColor="@color/cardview_light_background"
+                    android:backgroundTint="@color/md_theme_light_primary"
+                    style="@style/Button.Theme.M3.Segment"
+                    tools:ignore="UnusedAttribute" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

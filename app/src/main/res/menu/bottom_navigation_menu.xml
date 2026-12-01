@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/item_view_location"
+        android:enabled="true"
+        android:icon="@drawable/ic_map"
+        android:title="@string/view_map"/>
+    <item
+        android:id="@+id/item_not_found"
+        android:enabled="true"
+        android:icon="@drawable/ic_meter_2"
+        android:title="@string/not_found_meter"/>
+</menu>

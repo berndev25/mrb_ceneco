@@ -1,0 +1,43 @@
+# Gradle build files, intermediates, and caches
+.gradle/
+build/
+**/build/
+lint/
+**/lint/
+intermediates/
+**/intermediates/
+
+# Local configuration file (contains local SDK path)
+local.properties
+
+# Android Studio / IntelliJ IDEA files
+.idea/
+*.iml
+.navigation/
+
+# Native build outputs (CMake / NDK)
+.cxx/
+**/.cxx/
+.externalNativeBuild/
+obj/
+
+# Log files
+*.log
+hs_err_pid*.log
+
+# Built application files / outputs
+*.apk
+*.aar
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Android Studio captures / profiling
+captures/
+
+# OS generated files
+.DS_Store
+Thumbs.db

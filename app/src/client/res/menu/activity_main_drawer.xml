@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <item
+        android:id="@+id/drawer_read"
+        android:title="@string/item_read">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_home_item"
+                    android:icon="@drawable/ic_onreader"
+                    android:title="@string/menu_reader" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/drawer_account"
+        android:title="@string/item_account">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_pending"
+                    android:icon="@drawable/ic_unread_accounts_on"
+                    android:title="@string/menu_pending" />
+                <item
+                    android:id="@+id/nav_read"
+                    android:icon="@drawable/ic_read_accounts_on"
+                    android:title="@string/menu_read" />
+                <item
+                    android:id="@+id/nav_printed"
+                    android:icon="@drawable/ic_printed_on"
+                    android:title="@string/menu_printed" />
+                <item
+                    android:id="@+id/nav_uploaded"
+                    android:icon="@drawable/ic_upload_on"
+                    android:title="@string/menu_uploaded" />
+                <item
+                    android:id="@+id/item_error_upload"
+                    android:icon="@drawable/ic_unread_accounts_on"
+                    android:title="@string/menu_error_upload" />
+                <item
+                    android:id="@+id/nav_notfound"
+                    android:icon="@drawable/ic_not_found_on"
+                    android:title="@string/menu_notfound" />
+                <item
+                    android:id="@+id/nav_found"
+                    android:icon="@drawable/ic_found_on"
+                    android:title="@string/menu_found" />
+            </group>
+        </menu>
+    </item>
+    <item
+        android:id="@+id/drawer_sync"
+        android:title="@string/item_sync">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_download"
+                    android:icon="@drawable/ic_ondownload"
+                    android:title="@string/menu_download"/>
+                <item
+                    android:id="@+id/nav_upload"
+                    android:icon="@drawable/ic_onupload"
+                    android:title="@string/menu_upload"/>
+            </group>
+        </menu>
+    </item>
+    <item
+        android:id="@+id/drawer_analytics"
+        android:title="@string/item_analytics">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_analytics"
+                    android:icon="@drawable/ic_analytic"
+                    android:title="@string/menu_analytics"/>
+            </group>
+        </menu>
+    </item>
+<!--    <item-->
+<!--        android:id="@+id/drawer_rate"-->
+<!--        android:title="@string/rate_schedule">-->
+<!--        <menu>-->
+<!--            <group android:checkableBehavior="single">-->
+<!--                <item-->
+<!--                    android:id="@+id/nav_rate_schedule"-->
+<!--                    android:icon="@drawable/ic_rates"-->
+<!--                    android:title="@string/rates"/>-->
+<!--            </group>-->
+<!--        </menu>-->
+<!--    </item>-->
+<!--    <item-->
+<!--        android:id="@+id/drawer_print_summary"-->
+<!--        android:title="@string/print_summary">-->
+<!--        <menu>-->
+<!--            <group android:checkableBehavior="single">-->
+<!--                <item-->
+<!--                    android:id="@+id/nav_print_summary"-->
+<!--                    android:icon="@drawable/ic_print"-->
+<!--                    android:title="@string/print"/>-->
+<!--            </group>-->
+<!--        </menu>-->
+<!--    </item>-->
+    <item
+        android:id="@+id/drawer_settings"
+        android:title="@string/item_settings">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_clear_data"
+                    android:icon="@drawable/ic_delete"
+                    android:title="@string/clear_data"/>
+
+                <item
+                    android:id="@+id/read_file"
+                    android:icon="@drawable/ic_read_files"
+                    android:title="@string/read_export_file" />
+
+                <item
+                    android:id="@+id/backup_reading"
+                    android:icon="@drawable/ic_save"
+                    android:title="@string/backup_reading" />
+
+                <item
+                    android:id="@+id/test_print"
+                    android:icon="@drawable/test_printer"
+                    android:title="@string/test_print" />
+
+<!--                <item-->
+<!--                    android:id="@+id/configure_average"-->
+<!--                    android:icon="@drawable/ic_onreader"-->
+<!--                    android:title="@string/configure_average" />-->
+
+                <item
+                    android:id="@+id/configure_syncing"
+                    android:icon="@drawable/ic_sync"
+                    android:title="@string/allow_auto_upload" />
+
+<!--                <item-->
+<!--                    android:id="@+id/select_printer"-->
+<!--                    android:icon="@drawable/ic_select_printer"-->
+<!--                    android:title="@string/select_printer" />-->
+
+                <item
+                    android:id="@+id/nav_logout"
+                    android:icon="@drawable/ic_exit"
+                    android:title="@string/log_out"/>
+
+                <item
+                    android:id="@+id/item_update_password"
+                    android:icon="@drawable/ic_update"
+                    android:title="@string/update_password"/>
+            </group>
+        </menu>
+    </item>
+</menu>

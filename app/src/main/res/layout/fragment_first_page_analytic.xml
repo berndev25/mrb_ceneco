@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".analytics.presentation.FirstPageAnalytic">
+
+    <TextView
+        android:id="@+id/tv_reading_stat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/reading_statistics"
+        android:fontFamily="@font/roboto_medium"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        />
+    <com.github.mikephil.charting.charts.BarChart
+        android:id="@+id/bar_chart"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/tv_reading_stat"
+        android:layout_above="@+id/radio_button_1" />
+
+    <ImageView
+        android:id="@+id/radio_button_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_shaded_bullet"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:state_selected="true"
+        android:layout_marginBottom="5dp"
+        android:layout_marginEnd="5dp"
+        />
+
+    <ImageView
+        android:id="@+id/radio_button_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_blank_bullet"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_toEndOf="@+id/radio_button_1"
+        android:layout_marginBottom="5dp"
+        />
+</RelativeLayout>

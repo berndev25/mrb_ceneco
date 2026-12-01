@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+
+    <Transition
+        motion:constraintSetEnd="@+id/end"
+        motion:constraintSetStart="@id/start"
+        motion:duration="1500"
+        motion:autoTransition="animateToEnd">
+       <KeyFrameSet>
+       </KeyFrameSet>
+    </Transition>
+
+    <ConstraintSet android:id="@+id/start">
+        <Constraint
+            android:layout_height="1dp"
+            motion:layout_constraintTop_toTopOf="@+id/guidelineH20"
+            android:layout_width="1dp"
+            motion:layout_constraintStart_toStartOf="@+id/guideline10"
+            android:id="@+id/tv_logo"
+            android:alpha="0" />
+        <Constraint
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:layout_width="1dp"
+            motion:layout_constraintTop_toBottomOf="@+id/tv_logo"
+            motion:layout_constraintStart_toStartOf="@+id/guideline10"
+            android:id="@+id/tv_app_label_by"
+            android:alpha="0" />
+        <Constraint
+            android:id="@+id/txt_user_name"
+            motion:layout_constraintEnd_toEndOf="@+id/guideline90"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginStart="16dp"
+            motion:layout_constraintTop_toTopOf="@+id/guidelineH20"
+            motion:layout_constraintStart_toStartOf="@+id/guideline40"
+            android:alpha="0"
+            />
+
+        <Constraint
+            android:id="@+id/txt_password"
+            motion:layout_constraintEnd_toEndOf="@+id/guideline90"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            motion:layout_constraintTop_toBottomOf="@+id/txt_user_name"
+            android:layout_marginStart="16dp"
+            motion:layout_constraintStart_toStartOf="@+id/guideline40"
+            android:layout_marginTop="10dp"
+            android:alpha="0"
+            />
+
+        <Constraint
+            android:id="@+id/btn_login"
+            motion:layout_constraintEnd_toEndOf="@+id/guideline90"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            motion:layout_constraintTop_toBottomOf="@+id/txt_password"
+            android:layout_marginStart="16dp"
+            motion:layout_constraintStart_toStartOf="@+id/guideline40"
+            android:layout_marginTop="10dp"
+            android:alpha="0"
+            />
+
+        <Constraint
+            android:layout_height="wrap_content"
+            motion:layout_constraintStart_toStartOf="@+id/guideline10"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintEnd_toEndOf="@+id/guideline90"
+            android:layout_width="0dp"
+            android:alpha="0"
+            android:id="@+id/tv_device_id" />
+
+    </ConstraintSet>
+
+    <ConstraintSet android:id="@+id/end">
+        <Constraint
+            android:id="@+id/txt_user_name"
+            motion:layout_constraintEnd_toEndOf="@+id/guideline90"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="16dp"
+            motion:layout_constraintTop_toTopOf="@+id/guidelineH20"
+            motion:layout_constraintStart_toStartOf="@+id/guideline40" />
+
+        <Constraint
+            android:layout_height="wrap_content"
+            motion:layout_constraintStart_toStartOf="@+id/guideline10"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintEnd_toEndOf="@+id/guideline90"
+            android:layout_width="0dp"
+            android:id="@+id/tv_device_id" />
+    </ConstraintSet>
+</MotionScene>

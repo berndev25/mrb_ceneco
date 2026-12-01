@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".presentation.view.accounts.lowervoltage.LowerVoltageAccountsActivity">
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimaryDark"
+            android:theme="@style/ToolbarTheme" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                style="@style/MRB.CardView.Theme">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="15dp">
+                    <TextView
+                        android:id="@+id/lbl_meter_brand"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/meter_serial_no"
+                        android:textSize="16sp"
+                        android:layout_marginTop="10dp"
+                        android:visibility="gone"
+                        android:textColor="@color/md_theme_light_onPrimary" />
+
+                    <TextView
+                        android:id="@+id/tv_meter_brand"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_marginTop="10dp"
+                        android:layout_toEndOf="@+id/lbl_meter_brand"
+                        android:layout_toRightOf="@+id/lbl_meter_brand"
+                        android:visibility="gone"
+                        tools:ignore="RtlHardcoded" />
+
+                    <TextView
+                        android:id="@+id/lbl_meter_serial"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/meter_serial_no"
+                        android:textSize="16sp"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/lbl_meter_brand"
+                        android:textColor="@color/md_theme_light_onPrimary" />
+
+                    <TextView
+                        android:id="@+id/tv_meter_serial"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_marginTop="10dp"
+                        android:layout_toEndOf="@+id/lbl_meter_serial"
+                        android:layout_toRightOf="@+id/lbl_meter_serial"
+                        android:layout_below="@+id/lbl_meter_brand"
+                        tools:ignore="RtlHardcoded" />
+
+                    <TextView
+                        android:id="@+id/lbl_acc_name"
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/account_name"
+                        android:textSize="16sp"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/tv_meter_serial"
+                        android:textColor="@color/md_theme_light_onPrimary" />
+
+                    <TextView
+                        android:id="@+id/tv_acc_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/lbl_meter_serial"
+                        android:layout_toEndOf="@+id/lbl_acc_name"
+                        android:layout_toRightOf="@+id/lbl_acc_name"
+                        tools:ignore="RtlHardcoded" />
+
+                    <TextView
+                        android:id="@+id/lbl_acc_id"
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/account_id"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_below="@+id/tv_acc_name"
+                        android:layout_marginTop="10dp"
+                        android:textSize="16sp" />
+                    <TextView
+                        android:id="@+id/tv_acc_id"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_below="@+id/tv_acc_name"
+                        android:layout_marginTop="10dp"
+                        android:layout_toEndOf="@+id/lbl_acc_id"
+                        android:layout_toRightOf="@+id/lbl_acc_id"
+                        tools:ignore="RtlHardcoded" />
+
+
+                    <TextView
+                        android:id="@+id/lbl_seq_no"
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="Sequence No"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_below="@+id/tv_acc_id"
+                        android:layout_marginTop="10dp"
+                        android:textSize="16sp" />
+                    <TextView
+                        android:id="@+id/tv_sequence_no"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_below="@+id/tv_acc_id"
+                        android:layout_marginTop="10dp"
+                        android:layout_toEndOf="@+id/lbl_seq_no"
+                        android:layout_toRightOf="@+id/lbl_seq_no"
+                        tools:ignore="RtlHardcoded" />
+
+                    <TextView
+                        android:id="@+id/lbl_classification"
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/classification"
+                        android:textSize="16sp"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/tv_sequence_no"
+                        android:textColor="@color/md_theme_light_onPrimary" />
+
+                    <TextView
+                        android:id="@+id/tv_classification"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/tv_sequence_no"
+                        android:layout_toEndOf="@+id/lbl_classification"
+                        android:layout_toRightOf="@+id/lbl_classification"
+                        tools:ignore="RtlHardcoded" />
+
+                    <TextView
+                        android:id="@+id/lbl_address"
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/address"
+                        android:textSize="16sp"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/tv_classification"
+                        android:textColor="@color/md_theme_light_onPrimary" />
+
+                    <TextView
+                        android:id="@+id/tv_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/tv_classification"
+                        android:layout_toEndOf="@+id/lbl_address"
+                        android:layout_toRightOf="@+id/lbl_address"
+                        tools:ignore="RtlHardcoded" />
+
+                    <TextView
+                        android:id="@+id/lbl_prev_reading"
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/prev_reading"
+                        android:textSize="16sp"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/tv_address"
+                        android:textColor="@color/md_theme_light_onPrimary" />
+
+                    <TextView
+                        android:id="@+id/tv_prev_reading"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="right"
+                        android:textSize="16sp"
+                        android:textColor="@color/md_theme_light_onPrimary"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/tv_address"
+                        android:layout_toEndOf="@+id/lbl_prev_reading"
+                        tools:ignore="RtlHardcoded"
+                        android:layout_toRightOf="@+id/lbl_prev_reading" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"/>
+            <include layout="@layout/toggle_button" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="20dp"
+                >
+                <CheckBox
+                    android:id="@+id/cbx_oval_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/oval_type"
+                    android:layout_marginEnd="20dp"
+                    android:onClick="onCheckboxClicked"
+                    android:buttonTint="@color/md_theme_light_primary"
+                    app:endIconMode="clear_text"
+                    tools:ignore="UnusedAttribute,UsingOnClickInXml" />
+                <CheckBox
+                    android:id="@+id/cbx_stop_meter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:text="@string/stop_meter"
+                    android:onClick="onCheckboxClicked"
+                    android:buttonTint="@color/md_theme_light_primary"
+                    android:visibility="gone"
+                    tools:ignore="UnusedAttribute,UsingOnClickInXml" />
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txt_input_reading_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/input_reading"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                app:boxStrokeColor="@color/seed"
+                app:endIconMode="clear_text"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/txt_input_reading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/md_theme_light_onPrimaryContainer" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txt_input_prev_final_reading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/input_prev_final_reading"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                app:boxStrokeColor="@color/seed"
+                app:endIconMode="clear_text"
+                android:visibility="visible"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:inputType="numberDecimal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:focusable="true"
+                    android:textColor="@color/seed"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txt_input_remarks_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/remarks"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="50dp"
+                app:boxStrokeColor="@color/md_theme_light_primary"
+                app:endIconMode="dropdown_menu"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/tv_remarks"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    tools:ignore="LabelFor" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/btn_generate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="50dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                style="@style/Button.Theme.M3"
+                android:textSize="30sp"
+                android:text="@string/generate"/>
+
+            <Button
+                android:id="@+id/btn_take_photo"
+                style="@style/Button.Theme.M3.Segment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="50dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="@string/take_photo"
+                android:textSize="25sp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

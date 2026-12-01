@@ -1,0 +1,31 @@
+package com.gte.meterreadingceneco.main_feature.data.remote.data_model
+
+data class UploadReadingModel(
+    var ID:Int,
+    var RequestType:String,
+    var ForDownloadReference:String,
+    var ReaderID:String,
+    var DateRead:String,
+    var Duedate:String,
+    var AreaCode:String,
+    var TownCode:String,
+    var RouteCode:String,
+    var AccountID:String,
+    var BillMonth:String,
+    var PeriodFrom:String,
+    var PeriodTo:String,
+    var DemandKW:Double,
+    var Consumption:Double,
+    var TotalKwh:Double,
+    var PrevFinalReading:Double,
+    var CurrentReading:Double,
+    var DemandKWReading:Double,
+    var CurrentExportReading:Double,
+    var ExportBillAmount:Double,
+    var ForAveraging:Boolean,
+    var REC:Double,
+    var Latitude: Double,
+    var Longitude: Double,
+    var ReasonCode: String,
+    var IsCycleReading: Boolean
+)

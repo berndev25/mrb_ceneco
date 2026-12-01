@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".presentation.view.fragments.HomeFragment">
+
+    <TableRow
+        android:id="@+id/tableRow2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp">
+        <TextView
+            android:id="@+id/tv_label1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="20dp"
+            android:paddingStart="20dp"
+            android:layout_weight="1"
+            android:lines="2"
+            android:text="@string/search_acct_id_n_meter_serial_no"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="#A1A1A1"
+            tools:ignore="RtlSymmetry" />
+
+        <ImageButton
+            android:id="@+id/iv_scanner"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:scaleType="fitCenter"
+            android:background="@color/md_theme_light_primary"
+            android:src="@drawable/ic_scanner"
+            android:contentDescription="@string/image_scanner"
+            android:layout_marginRight="20dp"
+            android:layout_marginEnd="20dp" />
+    </TableRow>
+
+    <TableRow
+        android:id="@+id/tableRow1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tableRow2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp">
+
+        <Spinner
+            android:id="@+id/spinner_route"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_weight="1"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <EditText
+            android:id="@+id/txt_search_account"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:autofillHints=""
+            android:background="@drawable/custom_border"
+            android:drawableStart="@drawable/ic_search_24dp"
+            android:drawableLeft="@drawable/ic_search_24dp"
+            android:ellipsize="end"
+            android:ems="10"
+            android:gravity="right"
+            android:inputType="textUri"
+            android:padding="10dp"
+            android:singleLine="true"
+            android:textColor="#A1A1A1"
+            android:textSize="28sp"
+            tools:ignore="LabelFor,RtlHardcoded,SpeakableTextPresentCheck" />
+    </TableRow>
+
+    <Button
+        android:id="@+id/btn_home_search"
+        style="@style/Button.Theme.M3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="24dp"
+        android:text="@string/search"
+        android:layout_below="@+id/tableRow1"
+        android:textSize="30sp"
+       />
+
+</RelativeLayout>

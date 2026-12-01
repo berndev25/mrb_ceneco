@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:cacheColorHint="#00000000"
+        app:cardCornerRadius="3dp"
+        app:cardElevation="5dp"
+        app:cardUseCompatPadding="true">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="15dp">
+
+            <ImageView
+                android:id="@+id/iv_meter"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_onreader" />
+
+            <TextView
+                android:id="@+id/label_district"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_meter"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                android:text="Town Code : "
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tv_district_no"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_meter"
+                android:layout_marginStart="15dp"
+                android:layout_marginLeft="15dp"
+                android:layout_toEndOf="@+id/label_district"
+                android:layout_toRightOf="@+id/label_district"
+                android:text="12"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/label_route_no"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/label_district"
+                android:layout_marginTop="10dp"
+                android:text="Route No : "
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tv_route_no"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/label_district"
+                android:layout_marginStart="25dp"
+                android:layout_marginLeft="25dp"
+                android:layout_marginTop="10dp"
+                android:layout_toEndOf="@+id/label_route_no"
+                android:layout_toRightOf="@+id/label_route_no"
+                android:text="1313"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/label_route_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_route_no"
+                android:layout_marginTop="10dp"
+                android:text="Route Name/Zone Code : "
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tv_route_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_route_no"
+                android:layout_marginStart="25dp"
+                android:layout_marginLeft="25dp"
+                android:layout_marginTop="10dp"
+                android:layout_toEndOf="@+id/label_route_desc"
+                android:layout_toRightOf="@+id/label_route_desc"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/bar"
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_below="@+id/tv_route_desc"
+                android:layout_marginTop="15dp"
+                android:background="@color/md_theme_light_onPrimary" />
+
+            <TextView
+                android:id="@+id/tv_acc_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/bar"
+                android:gravity="center"
+                android:text="for reading"
+                android:textColor="@color/md_theme_light_secondary"
+                android:textSize="20sp"
+                android:textStyle="italic" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
